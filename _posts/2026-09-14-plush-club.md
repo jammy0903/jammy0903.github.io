@@ -14,7 +14,7 @@ tags: [개인프로젝트, 게임개발, 인형뽑기, PLUSH CLUB]
 
 이름은 **PLUSH CLUB — 두근두근 인형 탐험대**. 브라우저에서 바로 플레이하는 무료 인형뽑기 게임이다. 횟수 제한 없이 도전할 수 있고, 따로 설치할 필요도 없다.
 
-**[→ 두근두근 인형 탐험대 플레이하기](https://plush-club.fly.dev/?lang=ko)**
+**[→ 두근두근 인형 탐험대 플레이하기](https://plushclub.duckdns.org/?lang=ko&utm_source=blog)**
 
 ## 어떤 게임인지 영상부터
 
@@ -56,13 +56,13 @@ tags: [개인프로젝트, 게임개발, 인형뽑기, PLUSH CLUB]
 
 여러 나라에서도 플레이할 수 있도록 네 가지 언어를 지원한다.
 
-- [한국어로 플레이](https://plush-club.fly.dev/?lang=ko)
-- [Play in English](https://plush-club.fly.dev/?lang=en)
-- [日本語で遊ぶ](https://plush-club.fly.dev/?lang=ja)
-- [用中文游玩](https://plush-club.fly.dev/?lang=zh-CN)
+- [한국어로 플레이](https://plushclub.duckdns.org/?lang=ko&utm_source=blog)
+- [Play in English](https://plushclub.duckdns.org/?lang=en&utm_source=blog)
+- [日本語で遊ぶ](https://plushclub.duckdns.org/?lang=ja&utm_source=blog)
+- [用中文游玩](https://plushclub.duckdns.org/?lang=zh-CN&utm_source=blog)
 
 제작 과정에서는 AI 도구의 도움을 받았다. 코딩 보조와 일부 소품 일러스트 제작에 생성형 AI를 활용했고, 직접 플레이해 보면서 조작과 화면 구성을 다듬었다.
 
 잠깐 쉬면서 인형 몇 개 뽑거나 책상 꾸미고 싶을 때 가볍게 해보면 좋겠다. 집게 조작이 불편한 부분이나 추가됐으면 하는 소품이 있다면 댓글로 알려주세요!
 
-**[→ 무료로 플레이하기](https://plush-club.fly.dev/?lang=ko)**
+**[→ 무료로 플레이하기](https://plushclub.duckdns.org/?lang=ko&utm_source=blog)**
